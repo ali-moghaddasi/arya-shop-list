@@ -46,7 +46,7 @@ export default function ListSettings() {
   return (
     <div className="min-h-screen p-4">
       <div className="flex items-center gap-3 pt-10 pb-6">
-        <button onClick={() => navigate(-1 as any)} className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white">
+        <button onClick={() => window.history.back()} className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white">
           <ArrowRight className="w-5 h-5" />
         </button>
         <h1 className="text-white font-bold text-xl">تنظیمات لیست</h1>

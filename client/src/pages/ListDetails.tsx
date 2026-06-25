@@ -44,7 +44,7 @@ export default function ListDetails() {
   const [showAdd, setShowAdd] = useState(false);
   const [newItem, setNewItem] = useState({ name: "", quantity: "1", unit: "عدد", note: "" });
 
-  const { data: list } = useQuery({
+  const { data: list } = useQuery<{ id: number; name: string; ownerId: number }>({
     queryKey: [`/api/lists/${listId}`],
     queryFn: () => api.get(`/api/lists/${listId}`),
   });

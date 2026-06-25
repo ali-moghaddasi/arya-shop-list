@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#0d9488" rx="20"/>
+  <text x="100" y="80" font-family="sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">ARYA</text>
+  <text x="100" y="110" font-family="sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">MARKET</text>
+  <circle cx="100" cy="150" r="20" fill="white" opacity="0.3"/>
+</svg>
